@@ -1,0 +1,5 @@
+/* Content remains visible without JavaScript; motion only enhances the approved composition. */
+html.lenis.lenis-smooth{scroll-behavior:auto!important}
+.hero-content,.hero-media{will-change:transform,opacity}.gallery-frame,.business-card,.room-card,.contact-card{transform:translateZ(0)}
+[data-aos]{opacity:1!important}[data-aos=fade-up]{transform:translateY(20px)}[data-aos=fade-left]{transform:translateX(-20px)}[data-aos=fade-right]{transform:translateX(20px)}[data-aos].aos-animate{transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.hero-content,.hero-media{will-change:auto;transform:none!important}[data-aos]{transform:none!important}}
