@@ -1,0 +1,193 @@
+{
+  "legacy": {
+    "sr-guest-house-entrance": {
+      "upload": "image(2).png",
+      "width": 5181,
+      "height": 2902,
+      "source_sha256": "78b7f1180ab6e209cae25979722a7f06e8a4a7902acf91103a95e8d3174c4dd8",
+      "viewing_file": "assets/images/originals/sr-guest-house-entrance-original.jpg",
+      "viewing_sha256": "96d4901b47d01654b6daee18deddd8adc73440e88ccb5969e0aa3d7fde090e83"
+    },
+    "deluxe-queen-room": {
+      "upload": "image(3).png",
+      "width": 5760,
+      "height": 3840,
+      "source_sha256": "1d5cb246c42848e9a809eb5f65eb8bcdec876b1d6e37ec3025dc3d0b103c2ee3",
+      "viewing_file": "assets/images/originals/deluxe-queen-room-original.jpg",
+      "viewing_sha256": "08d908a3fb776d9082d3d3866d52c7b90ff431995bfd0e45aa51b8f38aa70a18"
+    },
+    "sr-guest-house-signage": {
+      "upload": "image(4).png",
+      "width": 3840,
+      "height": 5760,
+      "source_sha256": "c6a0534b9fbbc4cab5bfcf32b9fa64ea4f18463f00e5086a8ba8cbe0789c9e97",
+      "viewing_file": "assets/images/originals/sr-guest-house-signage-original.jpg",
+      "viewing_sha256": "a73b802e59e027b9bbeb2f2a797767abf22c6b65d389d059556b8d559dbb63a2"
+    },
+    "sr-guest-house-exterior": {
+      "upload": "image(6).png",
+      "width": 5760,
+      "height": 3840,
+      "source_sha256": "c9044518a3415c0b849ccddbf3cf549f64308dcb4bbadac1051506502d23a095",
+      "viewing_file": "assets/images/originals/sr-guest-house-exterior-original.jpg",
+      "viewing_sha256": "003fbd683f17964db755fd55625c71a317a17009ba0664f3b265e753fed37134"
+    },
+    "deluxe-twin-room": {
+      "upload": "image(7).png",
+      "width": 5760,
+      "height": 3840,
+      "source_sha256": "f12ed1487fa4b0a56d52e49c02dbf9546b42eef6e581a25bdd33220d7ce4ea5e",
+      "viewing_file": "assets/images/originals/deluxe-twin-room-original.jpg",
+      "viewing_sha256": "e98d45739297b8214088edf7fe4fdf5edbd56a284c95632159bb151db9bc6d11"
+    },
+    "deluxe-queen-room-side-view": {
+      "upload": "image(8).png",
+      "width": 5760,
+      "height": 3840,
+      "source_sha256": "1d5cb246c42848e9a809eb5f65eb8bcdec876b1d6e37ec3025dc3d0b103c2ee3",
+      "viewing_file": "assets/images/originals/deluxe-queen-room-side-view-original.jpg",
+      "viewing_sha256": "08d908a3fb776d9082d3d3866d52c7b90ff431995bfd0e45aa51b8f38aa70a18"
+    },
+    "deluxe-twin-room-bedding": {
+      "upload": "image(9).png",
+      "width": 5760,
+      "height": 3840,
+      "source_sha256": "674d5b2a533c43c8a9beb30f27a6e0f245e1b3ccaa2eb914218a35376690cf40",
+      "viewing_file": "assets/images/originals/deluxe-twin-room-bedding-original.jpg",
+      "viewing_sha256": "ce349b9d4e98f8b3211f064fed8d83c98ba376d39f8a9dcf62ab788221347406"
+    },
+    "attached-bathroom": {
+      "upload": "image(10).png",
+      "width": 3840,
+      "height": 5760,
+      "source_sha256": "042b687af86f4a8d3a76b3d023d5b6c951a48ab888d43f7b5e4d656b16a9ea41",
+      "viewing_file": "assets/images/originals/attached-bathroom-original.jpg",
+      "viewing_sha256": "ccb0a2a074897734fd219ae12d47ddbc19bb978b83785c36d1f4b28197347639"
+    },
+    "lift-and-corridor": {
+      "upload": "image(11).png",
+      "width": 5760,
+      "height": 3840,
+      "source_sha256": "78a85552d70a6fbf9a098084713ca323285c75ba75ee6a50bbd2414522f36cc7",
+      "viewing_file": "assets/images/originals/lift-and-corridor-original.jpg",
+      "viewing_sha256": "c64e33f97b424b0a354ae8c35a4c5d1e210c3a1add7417e146b83ae3cb96fdaf"
+    },
+    "interior-corridor": {
+      "upload": "image(12).png",
+      "width": 5760,
+      "height": 3840,
+      "source_sha256": "f7e106fa9f3da0114366b20588887b49d5b31caa03d5df8097e27d6bbd8c50dd",
+      "viewing_file": "assets/images/originals/interior-corridor-original.jpg",
+      "viewing_sha256": "4f8a1f1cf1d7811e0e6385265469dbb7e5ccbd21312242cab223e8175c2c5cf0"
+    },
+    "power-backup-generator": {
+      "upload": "image(13).png",
+      "width": 5760,
+      "height": 3840,
+      "source_sha256": "cf930f604c8243829b0488b012736705b4a175b0b8e1ca58ded3fb458f8bfe58",
+      "viewing_file": "assets/images/originals/power-backup-generator-original.jpg",
+      "viewing_sha256": "e81cd29058afc167c27ffd7f522fff7551cceb2feac70cf6e0bd067a2b733f65"
+    }
+  },
+  "new": {
+    "sr-guest-house-full-building": {
+      "upload": "image(33).png",
+      "width": 3087,
+      "height": 3804,
+      "source_sha256": "436162771702cac56b1e35f5de48add547e915e1537cd5681b0f74949ef44c06",
+      "original_file": "assets/images/originals/sr-guest-house-full-building-original.png",
+      "original_sha256": "436162771702cac56b1e35f5de48add547e915e1537cd5681b0f74949ef44c06",
+      "exact_original": true
+    },
+    "guest-house-bedroom-03": {
+      "upload": "image(34).png",
+      "width": 853,
+      "height": 1280,
+      "source_sha256": "edf386f888ecb131c09044df5685e00db36fe1a4559c5e47c78d09396b187b7f",
+      "original_file": "assets/images/originals/guest-house-bedroom-03-original.png",
+      "original_sha256": "edf386f888ecb131c09044df5685e00db36fe1a4559c5e47c78d09396b187b7f",
+      "exact_original": true
+    },
+    "guest-house-bedroom-04": {
+      "upload": "image(35).png",
+      "width": 1280,
+      "height": 853,
+      "source_sha256": "d4b30daff6cfdfb219b293e4121c53f793086e4365d7cd2f7849fb6825f1c1cb",
+      "original_file": "assets/images/originals/guest-house-bedroom-04-original.png",
+      "original_sha256": "d4b30daff6cfdfb219b293e4121c53f793086e4365d7cd2f7849fb6825f1c1cb",
+      "exact_original": true
+    },
+    "double-bedroom-01": {
+      "upload": "image(37).png",
+      "width": 853,
+      "height": 1280,
+      "source_sha256": "edf386f888ecb131c09044df5685e00db36fe1a4559c5e47c78d09396b187b7f",
+      "original_file": "assets/images/originals/double-bedroom-01-original.png",
+      "original_sha256": "edf386f888ecb131c09044df5685e00db36fe1a4559c5e47c78d09396b187b7f",
+      "exact_original": true
+    },
+    "double-bedroom-02": {
+      "upload": "image(38).png",
+      "width": 1280,
+      "height": 853,
+      "source_sha256": "5ce009314213ff4cecfefcf5ae3d8d8e3e9e1bc86b5954b46bd56c7ed10e6e63",
+      "original_file": "assets/images/originals/double-bedroom-02-original.png",
+      "original_sha256": "5ce009314213ff4cecfefcf5ae3d8d8e3e9e1bc86b5954b46bd56c7ed10e6e63",
+      "exact_original": true
+    },
+    "double-bedroom-03": {
+      "upload": "image(39).png",
+      "width": 5760,
+      "height": 3840,
+      "source_sha256": "1d5cb246c42848e9a809eb5f65eb8bcdec876b1d6e37ec3025dc3d0b103c2ee3",
+      "original_file": "assets/images/originals/double-bedroom-03-original.png",
+      "original_sha256": "1d5cb246c42848e9a809eb5f65eb8bcdec876b1d6e37ec3025dc3d0b103c2ee3",
+      "exact_original": true
+    },
+    "single-bedroom-01": {
+      "upload": "image(40).png",
+      "width": 1280,
+      "height": 853,
+      "source_sha256": "a02fed0f721c06dbfd0de503ecc1433eafa1f74ee43ea0a1c8f80d3537deeb7d",
+      "original_file": "assets/images/originals/single-bedroom-01-original.png",
+      "original_sha256": "a02fed0f721c06dbfd0de503ecc1433eafa1f74ee43ea0a1c8f80d3537deeb7d",
+      "exact_original": true
+    },
+    "single-bedroom-02": {
+      "upload": "image(41).png",
+      "width": 5760,
+      "height": 3840,
+      "source_sha256": "f5ca8f11ae85601521d1631ef0f03024a498becc557eafcbb26fddb7b8a69c21",
+      "original_file": "assets/images/originals/single-bedroom-02-original.png",
+      "original_sha256": "f5ca8f11ae85601521d1631ef0f03024a498becc557eafcbb26fddb7b8a69c21",
+      "exact_original": true
+    },
+    "single-bedroom-03": {
+      "upload": "image(42).png",
+      "width": 5760,
+      "height": 3840,
+      "source_sha256": "dd7856d1286303810af8fee57d0dac8c691b1e87379be538a51dfdf12e8981df",
+      "original_file": "assets/images/originals/single-bedroom-03-original.png",
+      "original_sha256": "dd7856d1286303810af8fee57d0dac8c691b1e87379be538a51dfdf12e8981df",
+      "exact_original": true
+    },
+    "attached-bathroom-additional": {
+      "upload": "image(43).png",
+      "width": 853,
+      "height": 1280,
+      "source_sha256": "47610d05b2d0d9e33a7c45e9468502b34ac99fd09ed2d7e3d45536c45e010233",
+      "original_file": "assets/images/originals/attached-bathroom-additional-original.png",
+      "original_sha256": "47610d05b2d0d9e33a7c45e9468502b34ac99fd09ed2d7e3d45536c45e010233",
+      "exact_original": true
+    }
+  },
+  "tariff": {
+    "upload": "image(36).png",
+    "width": 1106,
+    "height": 1422,
+    "source_sha256": "149a035b8e7e9bd1aa8d551693d593087384f6f16e64a0d20a70767994f8b34a",
+    "original_file": "assets/tariff/SR-Guest-House-Official-Room-Tariff.png",
+    "original_sha256": "149a035b8e7e9bd1aa8d551693d593087384f6f16e64a0d20a70767994f8b34a",
+    "exact_original": true
+  }
+}
