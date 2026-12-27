@@ -32,7 +32,7 @@
     window.AOS.init({ duration: 600, easing: 'ease-out-cubic', once: true, offset: 40, disable: reduced });
   }
   if (window.Lenis) {
-    const lenis = new window.Lenis({ duration: 1.05, smoothWheel: true, wheelMultiplier: .9 });
+    const lenis = new window.Lenis({ duration: 1.2, smoothWheel: true, wheelMultiplier: .9 });
     if (window.ScrollTrigger) lenis.on('scroll', window.ScrollTrigger.update);
     if (window.gsap) {
       window.gsap.ticker.add((time) => lenis.raf(time * 1000));
